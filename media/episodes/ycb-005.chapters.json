@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Intro to the world of Magazines"
+    },
+    {
+      "startTime": 343.6,
+      "title": "Four hour lunch"
+    },
+    {
+      "startTime": 775.9,
+      "title": "Classic anecdotes"
+    },
+    {
+      "startTime": 1227.3,
+      "title": "Graydon Carter's Rules for Life"
+    },
+    {
+      "startTime": 2269.5,
+      "title": "What is the point of the podcast?"
+    },
+    {
+      "startTime": 2394,
+      "title": "25 uses for a handkerchief"
+    }
+  ]
+}

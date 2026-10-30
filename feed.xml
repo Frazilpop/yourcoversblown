@@ -14,6 +14,26 @@
   <itunes:category text="Arts"><itunes:category text="Books"/></itunes:category>
   <itunes:image href="https://yourcoversblown.com/media/site/brand/show-cover.jpg"/>
   <item>
+    <title>When the Going Was Good – Graydon Carter</title>
+    <link>https://yourcoversblown.com/episodes/when-the-going-was-good-graydon-carter/</link>
+    <guid isPermaLink="true">https://yourcoversblown.com/episodes/when-the-going-was-good-graydon-carter/</guid>
+    <pubDate>Fri, 30 Oct 2026 09:00:00 +0000</pubDate>
+    <description>We're having a four hour lunch, with unlimited booze! This week the going is good, and we're charging it to the expense account.</description>
+    <content:encoded><![CDATA[<p>Lunch friends, dinner friends, weekend-vacation friends? We're not ready! And what should we do with our framed letters from world leaders? This week we're taking life advice from Spy Magazine co-founder and Vanity Fair editor Graydon Carter.</p>
+<p>This week's book: <em>When the Going Was Good</em> by Graydon Carter (2025)</p>
+<p>Further reading (and watching):<br>
+Exterminate/Regenerate by John Higgs (2025)<br>
+Bill Cunningham New York (2012)</p>]]></content:encoded>
+    <enclosure url="https://op3.dev/e,pg=aaae0414-bdf2-5d75-90e9-983cab46722e/yourcoversblown.com/media/episodes/ycb-005.mp3" length="42566462" type="audio/mpeg"/>
+    <itunes:episode>5</itunes:episode>
+    <itunes:duration>44:20</itunes:duration>
+    <itunes:image href="https://yourcoversblown.com/media/site/brand/show-cover.jpg"/>
+    <podcast:chapters url="https://yourcoversblown.com/media/episodes/ycb-005.chapters.json" type="application/json+chapters"/>
+    <itunes:explicit>true</itunes:explicit>
+    <dcmsx:book>When the Going Was Good</dcmsx:book>
+    <dcmsx:bookAuthor>Graydon Carter</dcmsx:bookAuthor>
+  </item>
+  <item>
     <title>Mood Machine – Liz Pelly</title>
     <link>https://yourcoversblown.com/episodes/mood-machine-liz-pelly/</link>
     <guid isPermaLink="true">https://yourcoversblown.com/episodes/mood-machine-liz-pelly/</guid>

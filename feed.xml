@@ -14,6 +14,23 @@
   <itunes:category text="Arts"><itunes:category text="Books"/></itunes:category>
   <itunes:image href="https://yourcoversblown.com/media/site/brand/show-cover.jpg"/>
   <item>
+    <title>The Nineties – Chuck Klosterman</title>
+    <link>https://yourcoversblown.com/episodes/the-nineties-chuck-klosterman/</link>
+    <guid isPermaLink="true">https://yourcoversblown.com/episodes/the-nineties-chuck-klosterman/</guid>
+    <pubDate>Fri, 13 Nov 2026 09:00:00 +0000</pubDate>
+    <description>This week we're selling out! Return to the nineties with us to relive the sights, sounds, and smells like teen spirit. It's like punk rock, but a podcast.</description>
+    <content:encoded><![CDATA[<p>Grab a Crystal Pepsi, sit back and relax. We're going back to a time when Nirvana was the best band ever, and The Phantom Menace the best movie. When videos were rented from a physical shop, and you didn't search the web, you &quot;surfed&quot; it. We'll be wearing our baseball caps backwards for this episode of Your Cover's Blown. An episode where we didn't try too hard, because that's the slacker way.</p>
+<p>This week's book: <em>The Nineties</em> by Chuck Klosterman (2022)</p>]]></content:encoded>
+    <enclosure url="https://op3.dev/e,pg=aaae0414-bdf2-5d75-90e9-983cab46722e/yourcoversblown.com/media/episodes/ycb-006.mp3" length="78323141" type="audio/mpeg"/>
+    <itunes:episode>6</itunes:episode>
+    <itunes:duration>1:21:35</itunes:duration>
+    <itunes:image href="https://yourcoversblown.com/media/site/brand/show-cover.jpg"/>
+    <podcast:chapters url="https://yourcoversblown.com/media/episodes/ycb-006.chapters.json" type="application/json+chapters"/>
+    <itunes:explicit>true</itunes:explicit>
+    <dcmsx:book>The Nineties</dcmsx:book>
+    <dcmsx:bookAuthor>Chuck Klosterman</dcmsx:bookAuthor>
+  </item>
+  <item>
     <title>When the Going Was Good – Graydon Carter</title>
     <link>https://yourcoversblown.com/episodes/when-the-going-was-good-graydon-carter/</link>
     <guid isPermaLink="true">https://yourcoversblown.com/episodes/when-the-going-was-good-graydon-carter/</guid>

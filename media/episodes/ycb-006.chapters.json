@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Growing Up in the Nineties"
+    },
+    {
+      "startTime": 250.1,
+      "title": "Slackers and Selling Out"
+    },
+    {
+      "startTime": 607,
+      "title": "Nirvana, Radiohead and Nevermind"
+    },
+    {
+      "startTime": 1445.2,
+      "title": "Ross Perot's 1992 Campaign"
+    },
+    {
+      "startTime": 1649,
+      "title": "Video Stores and Tarantino"
+    },
+    {
+      "startTime": 2171.1,
+      "title": "The Internet Before Smartphones"
+    },
+    {
+      "startTime": 2887.9,
+      "title": "Sitcoms and Star Wars"
+    },
+    {
+      "startTime": 3540.9,
+      "title": "OJ, Clinton and the Y2K"
+    },
+    {
+      "startTime": 4320.6,
+      "title": "The No Context Quiz"
+    },
+    {
+      "startTime": 4621.6,
+      "title": "Verdict and Nineties Nostalgia"
+    }
+  ]
+}

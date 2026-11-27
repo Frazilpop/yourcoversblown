@@ -14,6 +14,23 @@
   <itunes:category text="Arts"><itunes:category text="Books"/></itunes:category>
   <itunes:image href="https://yourcoversblown.com/media/site/brand/show-cover.jpg"/>
   <item>
+    <title>The AGI Chronicles – Kevin Roose</title>
+    <link>https://yourcoversblown.com/episodes/the-agi-chronicles-kevin-roose/</link>
+    <guid isPermaLink="true">https://yourcoversblown.com/episodes/the-agi-chronicles-kevin-roose/</guid>
+    <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
+    <description>This week's episode has been fully reverse engineered using the latest advancements in AI tools. But this isn't your average slop-fork that we just vibe-coded into existence. It's a machine-assisted podcast where the machines are our actual human brains.</description>
+    <content:encoded><![CDATA[<p>Are you ready to feel the AGI? Today we're prompting the question &quot;Where did ChatGPT even come from?&quot; and &quot;Who's this Claude everyone is talking about all of a sudden?&quot;. And what about Superintelligence? We think it's already here, in the form of a podcast!</p>
+<p>This week's book: * The AGI Chronicles* by Kevin Roose (2026)</p>]]></content:encoded>
+    <enclosure url="https://op3.dev/e,pg=aaae0414-bdf2-5d75-90e9-983cab46722e/yourcoversblown.com/media/episodes/ycb-007.mp3" length="78794285" type="audio/mpeg"/>
+    <itunes:episode>7</itunes:episode>
+    <itunes:duration>1:22:05</itunes:duration>
+    <itunes:image href="https://yourcoversblown.com/media/site/brand/show-cover.jpg"/>
+    
+    <itunes:explicit>true</itunes:explicit>
+    <dcmsx:book>The AGI Chronicles</dcmsx:book>
+    <dcmsx:bookAuthor>Kevin Roose</dcmsx:bookAuthor>
+  </item>
+  <item>
     <title>The Nineties – Chuck Klosterman</title>
     <link>https://yourcoversblown.com/episodes/the-nineties-chuck-klosterman/</link>
     <guid isPermaLink="true">https://yourcoversblown.com/episodes/the-nineties-chuck-klosterman/</guid>

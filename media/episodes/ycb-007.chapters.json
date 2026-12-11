@@ -1,0 +1,41 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Chinchilla"
+    },
+    {
+      "startTime": 184.5,
+      "title": "Unemployment and AI Risk"
+    },
+    {
+      "startTime": 532.8,
+      "title": "First Impressions of the Book"
+    },
+    {
+      "startTime": 1190.8,
+      "title": "Building Software With Claude"
+    },
+    {
+      "startTime": 1765.8,
+      "title": "How AI Is Changing Work"
+    },
+    {
+      "startTime": 2682.2,
+      "title": "Who to Trust in AI"
+    },
+    {
+      "startTime": 3010.1,
+      "title": "Human Level AI"
+    },
+    {
+      "startTime": 3651.1,
+      "title": "Rogue Chatbots"
+    },
+    {
+      "startTime": 4232,
+      "title": "Bans, Backlash and the Future"
+    }
+  ]
+}
